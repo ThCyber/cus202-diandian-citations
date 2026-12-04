@@ -1,0 +1,26 @@
+query_id,query,split,captured_on
+Q01,HK Hotel ICON The Market自助餐特色,train,2026-11-13
+Q02,HK Hotel ICON值不值得住,test,2026-11-13
+Q03,HK Hotel ICON入住评价,train,2026-11-13
+Q04,HK Hotel ICON哪个房间能看到海景,test,2026-11-13
+Q05,HK Hotel ICON房间隔音如何,train,2026-11-13
+Q06,HK Hotel ICON测评,train,2026-11-13
+Q07,HK Hotel ICON的亮点,train,2026-11-13
+Q08,HK Hotel ICON的住宿经历,train,2026-11-13
+Q09,HK Hotel ICON的健身房24小时开放吗,train,2026-11-13
+Q10,HK Hotel ICON的房间可不可以加床,train,2026-11-13
+Q11,HK Hotel ICON的泳池恒温吗,test,2026-11-13
+Q12,HK Hotel ICON的节日布景好看吗,train,2026-11-13
+Q13,HK Hotel ICON酒店住客在餐厅消费有优惠吗,train,2026-11-13
+Q14,HK Hotel ICON附近景点,train,2026-11-13
+Q15,HK Hotel ICON附近美食,train,2026-11-13
+Q16,Hotel ICON Angsana SPA推荐项目,train,2026-11-12
+Q17,Hotel ICON周边攻略,train,2026-11-12
+Q18,Hotel ICON哪里拍照好看,train,2026-11-12
+Q19,Hotel ICON怎么样,train,2026-11-12
+Q20,Hotel ICON房间怎么样,train,2026-11-12
+Q21,Hotel ICON的哪个餐厅值得一试,test,2026-11-12
+Q22,Hotel ICON节日套餐种草,train,2026-11-12
+Q23,Hotel ICON配套设施使用攻略,train,2026-11-12
+Q24,Hotel ICON附近的交通方便吗,test,2026-11-12
+Q25,PolyU员工/学生/校友在Hotel ICON消费有优惠吗,train,2026-11-12
